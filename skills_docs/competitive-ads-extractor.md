@@ -1,0 +1,7 @@
+# competitive-ads-extractor
+
+## 描述
+Extracts and analyzes competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, problems, and creative approaches are working. Helps inspire and improve your own ad campaigns.
+
+## 详细用法
+ # Competitive Ads Extractor  This skill extracts your competitors' ads from ad libraries and analyzes what's working—the problems they're highlighting, use cases they're targeting, and copy/creative that's resonating.  ## When to Use This Skill  - Researching competitor ad strategies - Finding inspiration for your own ads - Understanding market positioning - Identifying successful ad patterns - Analyzing messaging that works - Discovering new use cases or pain points - Planning ad campaigns with proven concepts  ## What This Skill Does  1. **Extracts Ads**: Scrapes ads from Facebook Ad Library, LinkedIn, etc. 2. **Captures Screenshots**: Saves visual copies of all ads 3. **Analyzes Messaging**: Identifies problems, use cases, and value props 4. **Categorizes Ads**: Groups by theme, audience, or format 5. **Identifies Patterns**: Finds common successful approaches 6. **Provides Insights**: Explains why certain ads likely perform well  ## How to Use  ### Basic Extraction  ``` Extract ...

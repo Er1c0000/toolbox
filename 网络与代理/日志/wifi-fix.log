@@ -1,0 +1,53 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20260912233925
+用户名: ER1C\Er1c
+RunAs 用户: ER1C\Er1c
+配置名称: 
+计算机: ER1C (Microsoft Windows NT 10.0.19045.0)
+主机应用程序: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\Er1c\Desktop\test\run-fix-elevated.ps1
+进程 ID: 12740
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+=== 修改前 ===
+
+DisplayName   DisplayValue
+-----------   ------------
+数据包合并    已启用
+MIMO 节能模式 自动 SMPS
+漫游主动性    3. 中间
+首选频带      1. 无首选项
+支持 U-APSD   已禁用
+
+
+[OK]   数据包合并 -> 已禁用（缓冲溢出会直接丢包）
+[OK]   MIMO 节能 -> 无 SMPS（禁止关闭射频链路）
+[OK]   漫游主动性 -> 最低（校园网同名 AP 多，减少切换丢包）
+[OK]   首选频带 -> 5GHz
+
+=== 修改后 ===
+
+DisplayName   DisplayValue
+-----------   ------------
+数据包合并    已禁用
+MIMO 节能模式 无 SMPS
+漫游主动性    1. 最低值
+首选频带      3. 首选 5GHz 频带
+支持 U-APSD   已禁用
+
+
+提示：当前用电池时无线网卡为「中等节能」。笔记本请插电游戏，或执行：
+  powercfg /setdcvalueindex SCHEME_CURRENT 19cbb8fa-5279-450e-9fac-8a3d5fedd0c1 12bbebe6-58d6-4636-95bb-3217ef867c1a 0
+
+改完请运行 .\wifi-test.ps1 对比丢包率。
+**********************
+Windows PowerShell 脚本结束
+结束时间: 20260912233946
+**********************

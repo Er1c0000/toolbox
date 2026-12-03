@@ -1,0 +1,7 @@
+# connect-apps
+
+## 描述
+Connect Claude to external apps like Gmail, Slack, GitHub. Use this skill when the user wants to send emails, create issues, post messages, or take actions in external services.
+
+## 详细用法
+ # Connect Apps  Connect Claude to 1000+ apps. Actually send emails, create issues, post messages - not just generate text about it.  ## Quick Start  ### Step 1: Install the Plugin  ``` /plugin install composio-toolrouter ```  ### Step 2: Run Setup  ``` /composio-toolrouter:setup ```  This will: - Ask for your free API key (get one at [platform.composio.dev](https://platform.composio.dev/?utm_source=Github&utm_content=AwesomeSkills)) - Configure Claude's connection to 1000+ apps - Take about 60 seconds  ### Step 3: Try It!  After setup, restart Claude Code and try:  ``` Send me a test email at YOUR_EMAIL@example.com ```  If it works, you're connected!  ## What You Can Do  | Ask Claude to... | What happens | |------------------|--------------| | \"Send email to sarah@acme.com about the launch\" | Actually sends the email | | \"Create GitHub issue: fix login bug\" | Creates the issue | | \"Post to Slack #general: deploy complete\" | Posts the message | | \"Add meeting notes to Notion\" |...
