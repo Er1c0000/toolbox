@@ -9,6 +9,7 @@
 
 ```
 test/
+├── AI全局配置/          # Codex / Gemini / Claude 通用全局规则源文、通用 Skills 与跨机一键同步脚本
 ├── AI工作流与经验/      # AI 使用方法讨论纪要、外部参考文章、各项目多模型协作方案
 ├── codex-quota-widget/  # Codex 额度桌面浮窗/托盘程序 + ESP32 硬件同步桥接
 ├── 网络与代理/          # FlClash 配置、Intel AX200 Wi-Fi 诊断与修复脚本
@@ -23,6 +24,14 @@ test/
 ```
 
 ## 各目录说明
+
+### AI全局配置
+
+详见 [AI全局配置/README.md](AI全局配置/README.md)：
+
+- `GLOBAL_RULES.md`：Codex / Gemini / Claude 共享的唯一全局规则模板（自动适配当前机器的仓库路径）。
+- `skills/`：跨工具通用自定义 Skills（`humanizer-zh`、`writing-style-skill`）。
+- `sync.py`：跨平台一键同步脚本，换新电脑克隆仓库后执行 `python AI全局配置/sync.py` 即可同步全部全局规则与通用 Skills。
 
 ### AI工作流与经验
 
