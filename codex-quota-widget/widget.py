@@ -139,6 +139,11 @@ def read_gemini():
     installed = Path(os.environ['LOCALAPPDATA']) / 'agy/bin/agy.exe'
     executable = str(installed) if installed.is_file() else shutil.which('agy.exe')
     if not executable:
+        registry = Path(os.environ['LOCALAPPDATA']) / 'Zed/external_agents/registry/antigravity-acp'
+        candidates = registry.glob('v_*/cli_windows_x64.exe')
+        executable = max((p for p in candidates if p.is_file()),
+                         key=lambda p: p.stat().st_mtime, default=None)
+    if not executable:
         raise RuntimeError('未找到 Antigravity CLI（agy）')
     try:
         result = subprocess.run(
